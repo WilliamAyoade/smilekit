@@ -1,0 +1,63 @@
+{
+ "m2": {
+  "vertical": 0.1836734693877551,
+  "butterfly": 0.9795918367346939,
+  "calendar": 0.0,
+  "exec_vertical": 0.04081632653061224,
+  "exec_butterfly": 0.02040816326530612,
+  "any": 0.9795918367346939,
+  "mean_violations_per_surface": {
+   "vertical": 0.3877551020408163,
+   "butterfly": 12.306122448979592,
+   "calendar": 0.0
+  },
+  "mean_violations_per_snapshot": {
+   "vertical": 0.3877551020408163,
+   "butterfly": 12.306122448979592,
+   "calendar": 0.0
+  },
+  "after_ssvi": 0.0,
+  "after_svi": 0.02040816326530612,
+  "after_spline": 1.0,
+  "ssvi_min_g": 0.2588599359499491,
+  "n": 49
+ },
+ "m3": {
+  "svi": {
+   "rmse_vp": 1.679222020615262,
+   "rmse_ba": 0.6788849317642714,
+   "inside_pct": 81.83792690233673,
+   "n": 13352
+  },
+  "ssvi": {
+   "rmse_vp": 2.6376173220289916,
+   "rmse_ba": 1.1874429702970506,
+   "inside_pct": 40.2486518873577,
+   "n": 13352
+  },
+  "spline": {
+   "rmse_vp": 0.8087740231245946,
+   "rmse_ba": 0.3632287587922318,
+   "inside_pct": 84.8262432594368,
+   "n": 13352
+  },
+  "heston": {
+   "rmse_vp": 6.91571709969976,
+   "rmse_ba": 4.431998309099321,
+   "inside_pct": 11.27920910724985,
+   "n": 13352
+  },
+  "times_s": {
+   "t_svi": 6.573470416999953,
+   "t_ssvi": 0.06236225000009199,
+   "t_heston": 1.37644920799994
+  },
+  "localvol": {
+   "all_finite": true,
+   "min_positive_share": 1.0,
+   "min_lvol": 0.3366604240532098,
+   "max_lvol": 4.696054032997105
+  },
+  "snapshot_heston_feller_share": 0.0
+ }
+}

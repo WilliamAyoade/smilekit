@@ -1,0 +1,85 @@
+{
+  "surfaces": 762,
+  "surfaces_tardis": 49,
+  "surfaces_trades": 713,
+  "tardis_free_tier": true,
+  "tardis_days_ok": 1,
+  "tardis_days_attempted": 24,
+  "surface_first": "2024-10-31 23:00:00+00:00",
+  "surface_last": "2026-10-17 07:00:00+00:00",
+  "cleaning": {
+    "BTC": {
+      "raw": 20668,
+      "drop_no_bid": 1595,
+      "drop_no_ask": 920,
+      "drop_wide_spread": 1995,
+      "drop_short_expiry": 1419,
+      "drop_itm": 6968,
+      "drop_iv_fail": 0,
+      "drop_thin_slice": 3,
+      "kept": 7768
+    },
+    "ETH": {
+      "raw": 16310,
+      "drop_no_bid": 2247,
+      "drop_no_ask": 1800,
+      "drop_wide_spread": 1796,
+      "drop_short_expiry": 752,
+      "drop_itm": 4121,
+      "drop_iv_fail": 0,
+      "drop_thin_slice": 10,
+      "kept": 5584
+    }
+  },
+  "rules": {
+    "max_rel_spread": 0.5,
+    "min_days": 2.0,
+    "min_strikes_per_slice": 5,
+    "otm_only": true
+  },
+  "df_parity_median": 1.0022993523227777,
+  "r_tbill_median": 0.04410000000000002,
+  "dtb3_rows": 18188,
+  "history": {
+    "BTC": {
+      "trades": 109938,
+      "days": 109,
+      "instrument_days": 19460,
+      "surface_points": 12642,
+      "first_day": "2026-07-01",
+      "last_day": "2026-10-17",
+      "hourly": {
+        "hours": 415,
+        "surfaces": 415,
+        "points": 16845
+      }
+    },
+    "ETH": {
+      "trades": 52835,
+      "days": 109,
+      "instrument_days": 11934,
+      "surface_points": 6297,
+      "first_day": "2026-07-01",
+      "last_day": "2026-10-17",
+      "hourly": {
+        "hours": 298,
+        "surfaces": 298,
+        "points": 5062
+      }
+    }
+  },
+  "history_window": {
+    "start": "2026-07-01",
+    "end": "2026-10-17",
+    "utc_hours": [
+      4,
+      8
+    ]
+  },
+  "history_rules": {
+    "min_price_coin": 0.0005,
+    "min_days": 2.0,
+    "min_instruments_per_slice": 5
+  },
+  "source_note": "Tardis.dev options_chain first-of-month free samples, hourly last quote; plus hourly surfaces from Deribit public trades in the back-test window"
+}
