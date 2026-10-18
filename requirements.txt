@@ -1,0 +1,6 @@
+numpy>=2.0
+scipy>=1.14
+pandas>=2.2
+pyarrow>=17
+pybind11>=2.13
+pytest>=8

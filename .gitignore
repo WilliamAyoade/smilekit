@@ -1,0 +1,9 @@
+.venv/
+venv/
+build/
+data/
+__pycache__/
+.pytest_cache/
+*.so
+.DS_Store
+.env
