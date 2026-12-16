@@ -104,9 +104,10 @@ def fit_svi_slice(k, iv, T, wts, prev: SVISlice | None = None, grid=K_GRID) -> n
         seeds.append(flat)
         if feasible(flat):
             cands.append(flat)
+    scale = 1.0 / max(stage1[0].cost * 2, 1e-12)  # objective ~1 at the unconstrained optimum
     for x0 in seeds:
-        r = minimize(obj, x0, method="SLSQP", bounds=list(zip(lo, hi)), constraints=cons,
-                     options={"maxiter": 500, "ftol": 1e-14})
+        r = minimize(lambda p: obj(p) * scale, x0, method="SLSQP", bounds=list(zip(lo, hi)), constraints=cons,
+                     options={"maxiter": 500, "ftol": 1e-10})
         if feasible(r.x):
             cands.append(r.x)
     if shifted is not None and feasible(shifted):
